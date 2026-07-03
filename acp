@@ -1,0 +1,24 @@
+print("My Daily Routine")
+# Step 1: Waking up
+print("I wake up at 6 AM.")
+
+# Step 2: Going to school
+print("I go to school at 7 AM.")
+
+# Step 3: Watching television after school
+print("I watch tv for one and a half hour after returnign from school while having lunch.")
+
+# Step 4: Studying in Tution
+print("I go to tution and study for 2 hours.")
+
+# Step 5: Relaxing
+print("I relax in the evening while scrolling and chatting with my family.")
+
+# Step 6: Having dinner
+print("I have dinner at around 8 am.")
+
+# Step 7: Completing homework
+print("I do my homework and any extra projects and then finally go to sleep.")
+
+# Calculating total study time in a week
+print("Total study hours in a week", 2 * 7)
